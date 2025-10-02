@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>보석 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>보석 게임</h1>
+    <div class="info">
+        <div class="score-container">점수: <span id="score">0</span></div>
+        <div class="timer-container">시간: <span id="timer">60</span></div>
+    </div>
+    <div id="game-board"></div>
+    <div id="game-rules">
+        <h2>게임 규칙</h2>
+        <ul>
+            <li><strong>5개 맞추기:</strong> 같은 색 보석 5개를 가로나 세로로 맞추면 폭탄 보석이 생성됩니다.</li>
+            <li><strong>네모(2x2) 맞추기:</strong> 같은 색 보석 4개가 2x2 사각형을 이루면 폭탄 보석이 생성됩니다.</li>
+            <li><strong>십자가 모양 맞추기:</strong> 5개의 보석이 십자가 모양을 이루면 폭탄 보석이 생성됩니다.</li>
+            <li><strong>폭탄 보석:</strong> 폭탄 보석을 터뜨리면 주변의 보석들이 함께 터집니다.</li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
